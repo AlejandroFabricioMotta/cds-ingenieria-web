@@ -115,3 +115,7 @@ body.rs { background: var(--color-fondo); }
 .rs-bloque--mejoras li { margin: .25rem 0; }
 .rs-mejoras__alerta { background: #FFFBEA; border-left: 4px solid #B88900; border-radius: 4px; padding: 12px 16px; margin-top: 1rem; }
 .rs-mejoras__alerta strong { color: #6B4700; }
+
+/* Estado por tarea (Hecho / Pendiente) en tarjetas de operativo */
+.rs-estados { list-style: none; padding: 0; margin: .8rem 0 0; }
+.rs-estados li { margin: 0 0 .35em; }
