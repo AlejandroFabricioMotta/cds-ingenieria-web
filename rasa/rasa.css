@@ -119,3 +119,9 @@ body.rs { background: var(--color-fondo); }
 /* Estado por tarea (Hecho / Pendiente) en tarjetas de operativo */
 .rs-estados { list-style: none; padding: 0; margin: .8rem 0 0; }
 .rs-estados li { margin: 0 0 .35em; }
+
+/* Tareas adicionales a la OC: una tarea por recuadro, con su foto */
+.rs-adic { list-style: none; padding: 0; margin: .8rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; align-items: start; }
+.rs-adic li { background: #fff; border: 1px solid var(--color-borde); border-radius: var(--radio); padding: 14px 16px; margin: 0; }
+.rs-adic p { margin: 0 0 .7rem; font-weight: 600; }
+.rs-adic .rs-fig { max-width: 100%; }
