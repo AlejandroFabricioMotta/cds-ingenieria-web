@@ -63,5 +63,16 @@
   });
   var guardada = null; try { guardada = sessionStorage.getItem('rs-clave'); } catch (e) {}
   if (guardada) { abrir(guardada, false).catch(function () { try { sessionStorage.removeItem('rs-clave'); } catch (e) {} }); }
+  destino.addEventListener('click', function (e) {
+    var bt = e.target.closest ? e.target.closest('.rs-carrusel__btn') : null; if (!bt) return;
+    var c = bt.closest('[data-carrusel]'), p = c.querySelector('.rs-carrusel__pista'), w = p.clientWidth + 20;
+    var i = Math.round(p.scrollLeft / w) + parseInt(bt.getAttribute('data-dir'), 10);
+    i = Math.max(0, Math.min(p.children.length - 1, i)); p.scrollTo({ left: i * w, behavior: 'smooth' });
+  });
+  destino.addEventListener('scroll', function (e) {
+    var p = e.target; if (!p.classList || !p.classList.contains('rs-carrusel__pista')) return;
+    var pos = p.parentNode.querySelector('.rs-carrusel__pos'), i = Math.round(p.scrollLeft / (p.clientWidth + 20));
+    pos.textContent = (i + 1) + ' / ' + p.children.length;
+  }, true);
   campo.focus();
 })();
