@@ -139,3 +139,11 @@ ul.rs-adic li { background: #fff; border: 1px solid var(--color-borde); border-r
 .rs-slide > .rs-h3:first-child { margin-top: .6rem !important; }
 .rs-slide .rs-bloque { background: var(--color-fondo-alt); }
 .rs-h3 .rs-tarj { margin-left: auto; font-family: var(--fuente-texto); font-size: .85rem; font-weight: 700; color: var(--color-texto-suave); }
+
+/* Avances en una columna, con la semana actual resaltada */
+.rs-barras { grid-template-columns: 1fr; max-width: 760px; gap: 12px; }
+.rs-hoy-nota { margin: 0 0 1rem; color: var(--color-acento-oscuro); }
+.rs-barra--hoy { background: #fff; border: 2px solid var(--color-acento); border-left-width: 6px; border-radius: var(--radio); padding: 10px 14px 12px; box-shadow: 0 2px 10px rgba(16,40,77,.12); }
+.rs-barra--hoy .rs-barra__top { font-weight: 700; }
+.rs-barra--hoy .rs-barra__pista { height: 14px; }
+.rs-hoy { font-style: normal; font-size: .72rem; font-weight: 800; letter-spacing: .1em; background: var(--color-acento-oscuro); color: #fff; border-radius: 999px; padding: 2px 10px; margin-left: 10px; vertical-align: middle; }
