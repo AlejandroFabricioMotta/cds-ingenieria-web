@@ -151,3 +151,7 @@ ul.rs-adic li { background: #fff; border: 1px solid var(--color-borde); border-r
 /* Portada alineada con la columna del resto del informe */
 .rs-portada .contenedor { max-width: 920px; }
 .rs-chk em.rs-rojo { color: #C62828; font-weight: 700; font-style: normal; }
+/* Alerta Técnica: color F6BE98 (borde y barra al 100 %, fondo al 50 %) */
+.rs-bloque--alerta { background: rgba(246,190,152,.5); border: 1px solid #F6BE98; border-left: 6px solid #F6BE98; }
+.rs-bloque--alerta .rs-mejoras__alerta { background: rgba(255,255,255,.6); border-left: 4px solid #F6BE98; }
+.rs-adic .rs-adic__nota { font-weight: 400; font-size: .92rem; color: var(--color-texto-suave); margin: 0; }
