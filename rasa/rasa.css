@@ -138,3 +138,4 @@ ul.rs-adic li { background: #fff; border: 1px solid var(--color-borde); border-r
 .rs-slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
 .rs-slide > .rs-h3:first-child { margin-top: .6rem !important; }
 .rs-slide .rs-bloque { background: var(--color-fondo-alt); }
+.rs-h3 .rs-tarj { margin-left: auto; font-family: var(--fuente-texto); font-size: .85rem; font-weight: 700; color: var(--color-texto-suave); }
