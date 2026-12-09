@@ -147,3 +147,4 @@ ul.rs-adic li { background: #fff; border: 1px solid var(--color-borde); border-r
 .rs-barra--hoy .rs-barra__top { font-weight: 700; }
 .rs-barra--hoy .rs-barra__pista { height: 14px; }
 .rs-hoy { font-style: normal; font-size: .72rem; font-weight: 800; letter-spacing: .1em; background: var(--color-acento-oscuro); color: #fff; border-radius: 999px; padding: 2px 10px; margin-left: 10px; vertical-align: middle; }
+.rs-nota-avance { margin: .2rem 0 1rem; padding: 10px 14px; background: #FFF6D6; border-left: 4px solid #E3B505; border-radius: 6px; color: #5A4300; font-size: .95rem; }
