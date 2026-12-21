@@ -3,57 +3,620 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Acceso restringido | CDS Ingeniería</title>
-  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>CDS Ingeniería | Gestión de Proyectos y Paradas de Planta (ShowDown)</title>
+  <meta name="description" content="Project Management Service para proyectos de ingeniería y construcción industrial y paradas programadas de planta (ShowDown). Más de 20 años de trayectoria, desde 2001.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.cdsingenieria.com.ar/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CDS Ingeniería">
+  <meta property="og:title" content="CDS Ingeniería | Gestión de Proyectos y Paradas de Planta (ShowDown)">
+  <meta property="og:description" content="Somos su PMO externa: tiempo, costo y continuidad operativa en proyectos industriales críticos.">
+  <meta property="og:image" content="https://www.cdsingenieria.com.ar/img/banner-conceptual.jpg">
+  <meta property="og:url" content="https://www.cdsingenieria.com.ar/">
   <meta name="theme-color" content="#10284D">
-  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="rasa.css?v=20261209g">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="rs">
+<body>
 
 <header class="menu">
   <div class="contenedor menu__interior">
-    <a class="menu__logo" href="../" aria-label="CDS Ingeniería, ir al sitio principal">
-      <img src="../img/logo-cds.png" width="580" height="196" alt="CDS Ingeniería">
+    <a class="menu__logo" href="#inicio" aria-label="CDS Ingeniería, ir al inicio">
+      <img src="img/logo-cds.png" width="580" height="196" alt="CDS Ingeniería">
     </a>
     <button class="menu__boton" id="menuBoton" aria-expanded="false" aria-controls="menuNav">Menú</button>
     <nav class="menu__nav" id="menuNav" aria-label="Principal">
-      <span id="rsEnlaces" class="rs-oculto" style="display:contents">
-        <a href="#novedades">Novedades</a>
-        <a href="#avances">Avances</a>
-        <a href="#cronograma">Cronograma</a>
-        <a href="#alcance">Alcance técnico</a>
-        <a href="#grupo">Grupo electrógeno</a>
-      </span>
-      <a class="boton boton--menu" href="../">Sitio CDS</a>
+      <a href="#servicio">Servicio</a>
+      <a href="#showdown">ShowDown</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#casos">Casos de éxito</a>
+      <a class="boton boton--menu" href="#contacto">Contactar</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <section class="rs-puerta" id="rsPuerta">
-    <div class="rs-puerta__caja">
-      <svg class="rs-candado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
-      <h1>Acceso restringido</h1>
-      <p>Seguimiento de obra de la ampliación de potencia eléctrica. Ingresá la clave que te compartimos.</p>
-      <form id="rsForm" autocomplete="off">
-        <label for="rsClave">Clave de acceso</label>
-        <input id="rsClave" type="password" autocomplete="current-password" required>
-        <p class="rs-error" id="rsError" role="alert"></p>
-        <button class="boton" type="submit">Ingresar</button>
-      </form>
+
+<!-- 1. INICIO -->
+<section class="portada" id="inicio">
+  <div class="contenedor">
+    <span class="sobretitulo" style="color:#8FD3CB">Project Management Service</span>
+    <h1>Gestión de Proyectos de Ingeniería y Construcción de Procesos Industriales</h1>
+    <p class="bajada">Más de 20 años gestionando proyectos críticos y Paradas Programadas de Planta (ShowDown) en la industria automotriz y alimenticia. Acompañamos a nuestros clientes como Project Managers industriales, asegurando tiempo, costo y continuidad operativa.</p>
+    <div class="portada__acciones">
+      <a class="boton" href="#contacto">Conversemos su proyecto</a>
+      <a class="boton boton--borde" href="#casos">Ver casos de éxito</a>
     </div>
-  </section>
-  <div id="rsContenido" class="rs-oculto"></div>
+    <!-- PENDIENTE DE CONFIRMAR: cifras tomadas de la web actual (Soluciones) -->
+    <div class="cifras" aria-label="CDS Ingeniería en cifras">
+      <div class="cifra"><strong>2001</strong><span>Año de establecimiento</span></div>
+      <div class="cifra"><strong>572</strong><span>Proyectos completados</span></div>
+      <div class="cifra"><strong>42</strong><span>Paradas de planta (ShowDown)</span></div>
+      <div class="cifra"><strong>11</strong><span>Reconocimientos internacionales</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 1b. CARRUSEL: plantas automotrices y clientes (recuperado de la web actual) -->
+<section class="carrusel" id="clientes" aria-roledescription="carrusel" aria-label="Plantas industriales y empresas con las que trabajamos">
+  <div class="contenedor carrusel__cabecera">
+    <div>
+      <span class="sobretitulo">Nuestras especialidades</span>
+      <h2>Industria automotriz y alimenticia</h2>
+    </div>
+    <div class="carrusel__controles">
+      <button type="button" class="carrusel__btn" id="carAnterior" aria-label="Imagen anterior">&#8249;</button>
+      <button type="button" class="carrusel__btn" id="carPausa" aria-label="Pausar el movimiento automático" aria-pressed="false">&#10074;&#10074;</button>
+      <button type="button" class="carrusel__btn" id="carSiguiente" aria-label="Imagen siguiente">&#8250;</button>
+    </div>
+  </div>
+  <div class="carrusel__ventana">
+    <div class="carrusel__pista" id="carPista" tabindex="0" role="group" aria-label="Imágenes: desplácese con las flechas del teclado o con los botones">
+    <div class="carrusel__filas">
+      <ul class="carrusel__fila carrusel__fila--a">
+        <li class="carrusel__item" style="--r:1.272;"><img src="img/galeria/tablero-baja-tension.jpg" width="432" height="340" alt="Técnico trabajando en un tablero eléctrico con interruptor de baja tensión" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.0; --bg:#fafafa;"><img src="img/galeria/logo-gm.jpg" width="300" height="300" alt="Logo de General Motors" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.862;"><img src="img/galeria/diagrama-gantt.jpg" width="633" height="340" alt="Mano trazando un diagrama de Gantt sobre un cronograma impreso" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.405;"><img src="img/galeria/tecnicos-subestacion.jpg" width="478" height="340" alt="Técnicos trabajando en una subestación eléctrica de alta tensión" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.405;"><img src="img/galeria/carne-asada.jpg" width="478" height="340" alt="Corte de carne vacuna asada" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.443;"><img src="img/galeria/electrovias-linea-elevada.jpg" width="491" height="340" alt="Electrovías de una línea elevada de ensamble" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.312;"><img src="img/galeria/agv-planta.jpg" width="446" height="340" alt="Vehículo de guiado automático (AGV) en una planta" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.506;"><img src="img/galeria/linea-carrocerias.jpg" width="512" height="340" alt="Línea de ensamble de carrocerías" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.018; --bg:#ffffff;"><img src="img/galeria/logo-peugeot.jpg" width="305" height="300" alt="Logo de Peugeot" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.405;"><img src="img/galeria/papel-higienico-profesional.jpg" width="478" height="340" alt="Rollos de papel higiénico de uso profesional" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.778;"><img src="img/galeria/celda-media-tension.jpg" width="604" height="340" alt="Maniobra manual sobre una celda de media tensión" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.455;"><img src="img/galeria/ingreso-camiones.jpg" width="495" height="340" alt="Camión ingresando a una planta por un control de acceso" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.509;"><img src="img/galeria/linea-tableros.jpg" width="513" height="340" alt="Operarios montando tableros de instrumentos en una línea de ensamble" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.459;"><img src="img/galeria/ranger-fin-de-linea.jpg" width="496" height="340" alt="Camioneta pick-up y operarios al final de la línea de ensamble" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.333; --bg:#ffffff;"><img src="img/galeria/logo-ford.jpg" width="224" height="168" alt="Logo de Ford" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.385;"><img src="img/galeria/alimento-mascotas-purina.jpg" width="471" height="340" alt="Alimento balanceado para mascotas de una planta de Purina" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.728;"><img src="img/galeria/seguimiento-obra.jpg" width="587" height="340" alt="Equipo con cascos revisando planos y una tablet" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.0;"><img src="img/galeria/llenadoras-aceite.jpg" width="340" height="340" alt="Llenadoras de aceite con cilindros de dosificación" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:0.989;"><img src="img/galeria/amarok-linea-elevada.jpg" width="336" height="340" alt="Camioneta elevada en una línea de ensamble" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.78;"><img src="img/galeria/utillaje-suspensiones.jpg" width="605" height="340" alt="Utillaje de una línea de suspensiones" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.303;"><img src="img/galeria/agv-cajas.jpg" width="443" height="340" alt="AGV transportando cajas sobre una línea de rodillos" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.229; --bg:#ffffff;"><img src="img/galeria/logo-vw.jpg" width="369" height="300" alt="Logo de Volkswagen" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.458;"><img src="img/galeria/chasis-camioneta-transportador.jpg" width="496" height="340" alt="Chasis de camioneta avanzando sobre un transportador naranja" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.405;"><img src="img/galeria/malla-acero.jpg" width="478" height="340" alt="Malla de alambre de acero" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.499;"><img src="img/galeria/ingenieria-planos.jpg" width="510" height="340" alt="Casco y planos sobre un escritorio, con un ingeniero al fondo" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.8;"><img src="img/galeria/andon-mejora-continua.jpg" width="612" height="340" alt="Tableros Andon con metas y eficiencia sobre una línea de producción" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.9;"><img src="img/galeria/modulo-electrovia-verde.jpg" width="649" height="340" alt="Módulo electrónico verde montado sobre un riel de electrovía" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.526;"><img src="img/galeria/ensamble-chasis-rolling.jpg" width="519" height="340" alt="Operarios ensamblando un chasis en la línea rolling" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.334; --bg:#ffffff;"><img src="img/galeria/logo-paladini.jpg" width="400" height="300" alt="Logo de Paladini" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.455;"><img src="img/galeria/operario-bajo-vehiculo.jpg" width="495" height="340" alt="Operario trabajando bajo un vehículo blanco en la línea" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.328;"><img src="img/galeria/ingenieros-pantallas.jpg" width="452" height="340" alt="Dos ingenieros con ropa de seguridad analizando información en pantallas" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.766;"><img src="img/galeria/exoesqueleto-herramienta.jpg" width="600" height="340" alt="Operario con exoesqueleto sosteniendo una herramienta en alto" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.778;"><img src="img/galeria/transportadores-linea.jpg" width="604" height="340" alt="Operarios bajo un vehículo en una línea con transportadores" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.452;"><img src="img/galeria/carroceria-elevada-operarios.jpg" width="494" height="340" alt="Carrocería elevada sobre una línea de ensamble con operarios debajo" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.132; --bg:#ffffff;"><img src="img/galeria/logo-unilever.jpg" width="340" height="300" alt="Logo de Unilever" loading="lazy" decoding="async"></li>
+      </ul>
+      <ul class="carrusel__fila carrusel__fila--b">
+        <li class="carrusel__item" style="--r:1.786;"><img src="img/galeria/linea-ensamble-vehiculos.jpg" width="607" height="340" alt="Línea de ensamble de vehículos con transportadores elevados" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.504;"><img src="img/galeria/cosecha-soja.jpg" width="511" height="340" alt="Cosecha de soja descargada en una tolva" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.765;"><img src="img/galeria/robot-celda-ensamble.jpg" width="300" height="170" alt="Robot industrial en una celda de ensamble" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.787;"><img src="img/galeria/operarios-exoesqueleto.jpg" width="608" height="340" alt="Operarios con exoesqueleto trabajando en una línea de ensamble" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.9;"><img src="img/galeria/tablero-andon.jpg" width="700" height="293" alt="Tablero Andon sobre una línea de ensamble" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.778; --bg:#ffffff;"><img src="img/galeria/logo-molinos.jpg" width="533" height="300" alt="Logo de Molinos" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.329;"><img src="img/galeria/transformador.jpg" width="452" height="340" alt="Transformador con conexiones de media tensión" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.305;"><img src="img/galeria/arc-flash-tableros.jpg" width="444" height="340" alt="Técnico con equipo de protección frente a tableros eléctricos" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.302;"><img src="img/galeria/sala-supervision.jpg" width="443" height="340" alt="Sala de supervisión con múltiples pantallas" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.329;"><img src="img/galeria/modulo-shienenbus.jpg" width="218" height="164" alt="Módulo del sistema Shienenbus montado sobre electrovía" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.446;"><img src="img/galeria/soldadura-robotizada.jpg" width="492" height="340" alt="Soldadura robotizada de una carrocería" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:2.0; --bg:#ffffff;"><img src="img/galeria/logo-nestle.jpg" width="700" height="232" alt="Logo de Nestlé" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.401;"><img src="img/galeria/corte-acero-chispas.jpg" width="476" height="340" alt="Corte con chispas sobre una chapa de acero" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.45;"><img src="img/galeria/tablero-plc.jpg" width="493" height="340" alt="Técnico cableando un tablero de automatización con PLC" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.775;"><img src="img/galeria/carroceria-exoesqueleto.jpg" width="603" height="340" alt="Carrocería en línea con operarios, uno de ellos con exoesqueleto" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.451;"><img src="img/galeria/lector-codigo-barras.jpg" width="493" height="340" alt="Lector de código de barras de un sistema de posicionamiento absoluto" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.449;"><img src="img/galeria/linea-asientos.jpg" width="493" height="340" alt="Operarios en una línea de ensamble de asientos" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.776; --bg:#ffffff;"><img src="img/galeria/logo-cargill.jpg" width="380" height="214" alt="Logo de Cargill" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.101;"><img src="img/galeria/procesamiento-carne.jpg" width="374" height="340" alt="Carne vacuna colgada en una línea de procesamiento" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.504;"><img src="img/galeria/centro-distribucion.jpg" width="400" height="266" alt="Centro de distribución con andenes de carga" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.285;"><img src="img/galeria/tableros-de-control.jpg" width="437" height="340" alt="Pantallas, tablet y celular con tableros de control" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.748;"><img src="img/galeria/barrera-ingreso-camiones.jpg" width="594" height="340" alt="Camión frente a una barrera de control de ingreso" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.785;"><img src="img/galeria/operario-exoesqueleto-inferior.jpg" width="607" height="340" alt="Operario con exoesqueleto trabajando bajo un vehículo" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:2.0; --bg:#ffffff;"><img src="img/galeria/logo-viterra.jpg" width="700" height="227" alt="Logo de Viterra" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.538;"><img src="img/galeria/linea-produccion-vehiculos.jpg" width="523" height="340" alt="Fila de vehículos en una línea de producción" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.5;"><img src="img/galeria/realidad-aumentada.jpg" width="510" height="340" alt="Realidad aumentada sobre un equipo industrial vista desde un celular" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.782;"><img src="img/galeria/seguridad-emergencia.jpg" width="606" height="340" alt="Celda de seguridad con botón de emergencia" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.445;"><img src="img/galeria/tablero-andon-linea.jpg" width="491" height="340" alt="Tablero Andon con indicadores rojos y verdes sobre la línea de producción" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:0.857;"><img src="img/galeria/celda-ensamble-planta.jpg" width="291" height="340" alt="Celda de ensamble en una planta industrial" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:0.994;"><img src="img/galeria/vehiculos-fin-de-linea.jpg" width="338" height="340" alt="Operarios junto a una fila de vehículos recién ensamblados" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item carrusel__item--logo" style="--r:1.0; --bg:#ffffff;"><img src="img/galeria/logo-rafaela-alimentos.jpg" width="146" height="146" alt="Logo de Rafaela Alimentos" loading="lazy" decoding="async"></li>
+        <li class="carrusel__item" style="--r:1.9;"><img src="img/galeria/linea-carrocerias-vista-superior.jpg" width="700" height="336" alt="Línea de carrocerías en una planta automotriz" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. SERVICIO PRINCIPAL -->
+<section class="seccion" id="servicio">
+  <div class="contenedor">
+    <div class="titulo-seccion">
+      <span class="sobretitulo">Servicio principal</span>
+      <h2>Project Management Service: su PMO externa</h2>
+      <p class="bajada">Evitamos el fracaso en proyectos de alta complejidad. Somos el brazo técnico que representa los intereses de la Propiedad, con control total sobre contratistas y presupuestos de gran escala.</p>
+    </div>
+
+    <h3>Por qué una PMO externa y no solo un contratista</h3>
+    <div class="grilla grilla--3" style="margin-bottom:1.6rem">
+      <div class="tarjeta tarjeta--simple tarjeta--img"><img src="img/pmo/triple-restriccion.jpg" width="540" height="279" alt="Profesional sosteniendo aros que representan alcance, cronograma y presupuesto bajo control del valor ganado" loading="lazy" decoding="async"><div class="tarjeta__cuerpo"><h3>Triple restricción</h3><p>Protegemos las líneas base de alcance, cronograma (ruta crítica) y presupuesto, con control del valor ganado (EVM).</p></div></div>
+      <div class="tarjeta tarjeta--simple tarjeta--img"><img src="img/pmo/gestion-de-cambios.jpg" width="540" height="279" alt="Profesional aprobando con un sello una solicitud de cambio entre distintos caminos posibles" loading="lazy" decoding="async"><div class="tarjeta__cuerpo"><h3>Gestión de cambios</h3><p>Cada solicitud de cambio pasa por un análisis de impacto técnico-económico y por la aprobación de la Propiedad.</p></div></div>
+      <div class="tarjeta tarjeta--simple tarjeta--img"><img src="img/pmo/riesgos-anticipados.jpg" width="540" height="279" alt="Profesional revisando un cuadro de riesgos críticos con plan de mitigación y reserva de contingencia" loading="lazy" decoding="async"><div class="tarjeta__cuerpo"><h3>Riesgos anticipados</h3><p>Identificamos riesgos críticos y diseñamos planes de mitigación y reservas de contingencia.</p></div></div>
+      <div class="tarjeta tarjeta--simple tarjeta--img"><img src="img/pmo/calidad-y-adquisiciones.jpg" width="540" height="279" alt="Profesional inspeccionando piezas mecánicas junto a una lista de verificación ISO, IATF y HACCP" loading="lazy" decoding="async"><div class="tarjeta__cuerpo"><h3>Calidad y adquisiciones</h3><p>Pliegos técnicos rigurosos, análisis comparativo de ofertas y auditoría del cumplimiento normativo (ISO, IATF, HACCP).</p></div></div>
+      <div class="tarjeta tarjeta--simple tarjeta--img"><img src="img/pmo/flujo-financiero.jpg" width="540" height="279" alt="Profesional certificando el avance real de obra antes de liberar un pago" loading="lazy" decoding="async"><div class="tarjeta__cuerpo"><h3>Flujo financiero</h3><p>Certificamos cada avance real de obra antes de emitir pagos, alineando egresos y progreso físico.</p></div></div>
+      <div class="tarjeta tarjeta--simple tarjeta--img"><img src="img/pmo/comunicacion-y-reportes.jpg" width="540" height="279" alt="Profesional revisando un tablero con el resumen ejecutivo semanal de indicadores clave" loading="lazy" decoding="async"><div class="tarjeta__cuerpo"><h3>Comunicación y reportes</h3><p>Reportes ejecutivos semanales con indicadores clave (KPIs) para decidir sin lidiar con la complejidad diaria.</p></div></div>
+    </div>
+    <p class="bajada" style="margin-bottom:2.4rem"><strong>Transferencia de activos:</strong> al cierre entregamos el Libro de Lecciones Aprendidas y la documentación conforme a obra, para que el conocimiento quede dentro de su empresa.</p>
+
+    <div class="titulo-seccion">
+      <span class="sobretitulo">Metodología</span>
+      <h2>El Método CDS</h2>
+    </div>
+    <div class="grilla grilla--4 metodo">
+      <div class="tarjeta paso"><h3>Ingeniería de Viabilidad y Pre-Budgeting</h3><p class="lema">El blindaje financiero</p><p>Ingeniería de costos basada en datos históricos y condiciones reales de mercado, para evitar desvíos desde el origen del proyecto.</p></div>
+      <div class="tarjeta paso"><h3>Ingeniería de Licitación y Selección Técnica</h3><p class="lema">El escudo contractual</p><p>Pliegos técnicos y administrativos de alta complejidad y análisis comparativo de ofertas (TCO).</p></div>
+      <div class="tarjeta paso"><h3>Control de Ejecución Multidisciplinar</h3><p class="lema">La orquesta técnica</p><p>Sincronizamos las disciplinas civil, mecánica, eléctrica y de control, y supervisamos la ruta crítica.</p></div>
+      <div class="tarjeta paso"><h3>Cierre Estratégico y Capitalización</h3><p class="lema">La entrega del activo intelectual</p><p>Certificación final de obra, reportes de cierre y entrega del Libro de Lecciones Aprendidas.</p></div>
+    </div>
+
+    <div class="titulo-seccion" style="margin-top:3.4rem">
+      <span class="sobretitulo">Servicios fundamentales</span>
+      <h2>Planificación, Seguimiento y Control, Gestión de Procedimientos</h2>
+    </div>
+    <div class="grilla grilla--3">
+      <article class="tarjeta">
+        <h3>Planificación</h3>
+        <p>Planificamos con técnicas del Project Management y herramientas informáticas especializadas, en forma determinística y probabilística, para obtener un plan más realista.</p>
+        <ul>
+          <li>Plan de Gestión y cronograma con línea base</li>
+          <li>Camino crítico y cash-flow del proyecto</li>
+          <li>Análisis de demanda de recursos e interferencias</li>
+          <li>Curvas "S" y tableros de comando con indicadores</li>
+        </ul>
+        <ul class="herramientas" aria-label="Herramientas"><li>MS Project</li><li>Oracle Primavera P6</li><li>Primavera Risk Analysis</li></ul>
+      </article>
+      <article class="tarjeta">
+        <h3>Seguimiento y Control</h3>
+        <p>Monitoreamos el ciclo completo del proyecto, con la frecuencia que exija su complejidad, para detectar variaciones respecto del plan y corregir a tiempo.</p>
+        <ul>
+          <li>Gestión de cambios documentada (aprobados y rechazados)</li>
+          <li>Control de variaciones de plan y de adicionales</li>
+          <li>Análisis de riesgo: eliminar, reducir o transferir impactos</li>
+          <li>Planificación probabilística con simulación de escenarios</li>
+        </ul>
+      </article>
+      <article class="tarjeta">
+        <h3>Gestión de Procedimientos</h3>
+        <p>Diseñamos y confeccionamos la documentación de gestión y su secuencia de uso, aplicable a proyectos específicos y replicable en proyectos futuros.</p>
+        <ul>
+          <li>Manual guía de procedimientos de gestión</li>
+          <li>Acta constitutiva y enunciado del alcance (templates)</li>
+          <li>Tablero de control con técnica de valor ganado (EVT)</li>
+          <li>Evaluación de contratistas y check-list de cierre</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SHOWDOWN (DIFERENCIAL) -->
+<section class="seccion seccion--oscura" id="showdown">
+  <div class="contenedor showdown">
+    <div>
+      <span class="sobretitulo">Nuestro diferencial</span>
+      <h2>Paradas Programadas de Planta – ShowDown</h2>
+      <p class="bajada">Nos destacamos en la gestión de ShowDown y en la confiabilidad del arranque posterior. Una parada mal coordinada detiene su negocio: la planificamos y la controlamos como un proyecto crítico.</p>
+      <p class="bajada" style="margin-bottom:1.4rem"><span class="etiqueta-sd">42 paradas de planta gestionadas</span></p>
+      <a class="boton" href="#contacto">Planifique su próxima parada</a>
+    </div>
+    <ul class="showdown__lista">
+      <li><strong>Planificación de la parada:</strong> tareas, ruta crítica y recursos en ventanas de tiempo reducidas.</li>
+      <li><strong>Coordinación de gremios y contratistas:</strong> eliminamos interferencias y cuellos de botella.</li>
+      <li><strong>Riesgo cuantificado antes de ejecutar:</strong> planificación probabilística y planes de contingencia.</li>
+      <li><strong>Seguimiento y control durante la parada:</strong> reportes y acciones correctivas a tiempo.</li>
+      <li><strong>Arranque confiable:</strong> ingeniería y planificación que minimizan el riesgo en la puesta en funcionamiento.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. PROYECTOS QUE DOMINAMOS -->
+<section class="seccion seccion--alt" id="proyectos">
+  <div class="contenedor">
+    <div class="titulo-seccion">
+      <span class="sobretitulo">Tipos de proyectos</span>
+      <h2>Proyectos que gestionamos como Project Manager</h2>
+      <p class="bajada">Conocemos la ingeniería de adentro: eso nos permite gestionar con criterio técnico los proyectos donde la especialidad define el éxito.</p>
+    </div>
+    <div class="grilla grilla--2">
+      <article class="tarjeta tarjeta--img">
+        <img src="img/pmo-automatizacion-automotriz.jpg" width="800" height="454" style="aspect-ratio:16/9;object-position:50% 40%" alt="Operarios trabajando en una línea de montaje automotriz" loading="lazy" decoding="async">
+        <div class="tarjeta__cuerpo">
+        <h3>Soluciones de Automatización para la Industria Automotriz</h3>
+        <p>Actualización de sistemas de control y supervisión (PLC, remotas, HMI y Scada) de líneas de producción en reducidas ventanas de parada.</p>
+        <ul>
+          <li>Conveyors y electrovías (sistemas Shienenbus)</li>
+          <li>Sistemas Andon integrados a la red Ethernet y al ERP</li>
+          <li>Robots y dispositivos de soldadura</li>
+          <li>Sistemas AGV e inducción magnética</li>
+        </ul>
+      </div>
+      </article>
+      <article class="tarjeta tarjeta--img">
+        <img src="img/pmo-estudios-electricos.jpg" width="800" height="555" style="aspect-ratio:16/9;object-position:60% 22%" alt="Técnico con casco operando una celda de media tensión" loading="lazy" decoding="async">
+        <div class="tarjeta__cuerpo">
+        <h3>Estudios Eléctricos en Media y Baja Tensión</h3>
+        <p>Ingeniería de detalle y estudios para la distribución eléctrica de plantas industriales.</p>
+        <ul>
+          <li>Arc Flash, con etiquetas para cada tablero</li>
+          <li>Sistemas de medición comercial SMEC (CAMMESA)</li>
+          <li>Celdas y transformadores de media tensión</li>
+          <li>Capacidad de carga, electrificación y granjas solares</li>
+        </ul>
+      </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CASOS DE ÉXITO -->
+<section class="seccion" id="casos">
+  <div class="contenedor">
+    <div class="titulo-seccion">
+      <span class="sobretitulo">Proyectos ejecutados desde 2001</span>
+      <h2>Casos de éxito</h2>
+      <p class="bajada">Cada proyecto se convirtió en un activo de sabiduría para los que vendrán. Estos son algunos de los realizados para empresas líderes de los sectores automotriz, alimenticio, metalúrgico y energético.</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar casos">
+      <button class="filtro" data-filtro="todos" aria-pressed="true">Todos (50)</button>
+      <button class="filtro" data-filtro="pm" aria-pressed="false">Gestión de Proyectos (13)</button>
+      <button class="filtro" data-filtro="auto" aria-pressed="false">Automatización (18)</button>
+      <button class="filtro" data-filtro="elec" aria-pressed="false">Estudios Eléctricos MT/BT (19)</button>
+    </div>
+    <div class="grilla grilla--3" id="listaCasos">
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Rafaela Alimentos – Planta Casilda</h3>
+          <p class="caso__desc">Project Manager Service en la línea de Kosher.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Ford Argentina</h3>
+          <p class="caso__desc">Project Management Service: fusión de las líneas Ranger y Focus.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Ford Argentina</h3>
+          <p class="caso__desc">Project Management en la instalación de una nueva línea de Suspensión Trasera y Delantera.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">General Motors Argentina</h3>
+          <p class="caso__desc">Construction Management Service – Programa VIVA.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">General Motors Argentina</h3>
+          <p class="caso__desc">Ampliación del edificio administrativo.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Nestlé Purina</h3>
+          <p class="caso__desc">Project Management Service en la ampliación de la nueva línea 4.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Nestlé Purina</h3>
+          <p class="caso__desc">Project Management Service en la construcción del nuevo Centro de Distribución.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Gerdau</h3>
+          <p class="caso__desc">Project Management Service en Parada de Mantenimiento de Planta.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span><span class="etiqueta etiqueta--sd">ShowDown</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Celulosa Argentina</h3>
+          <p class="caso__desc">Project Management Service en proyecto de cambio de serpentina en caldera.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Molinos del Río de la Plata – Planta Tres Cruces</h3>
+          <p class="caso__desc">Ampliación del nuevo Horno Continuo Alkar; minimizar riesgos en la implementación en planta.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Viterra</h3>
+          <p class="caso__desc">Gestión de proyecto: sistema de ingreso de camiones en 14 plantas.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">NetCDS</h3>
+          <p class="caso__desc">Desarrollo de PMO (Project Management Office).</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="pm">
+          <h3 class="caso__cliente">Camargo Correa Argentina</h3>
+          <p class="caso__desc">Desarrollo de procedimientos de gestión de proyectos.</p>
+          <div class="caso__etiquetas"><span class="etiqueta etiqueta--pm">Gestión de Proyectos</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Volkswagen Argentina</h3>
+          <p class="caso__desc">Sistema de posicionamiento absoluto en líneas Rolling, Skyllet y Elevada (Amarok).</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Volkswagen Argentina</h3>
+          <p class="caso__desc">Programación y puesta a punto de la sincronización de la estación de acople de motor Amarok.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Volkswagen Argentina</h3>
+          <p class="caso__desc">Acondicionamiento de electrovías Vahle para el sistema Shienenbus de LJU.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">GM Argentina y VW Argentina</h3>
+          <p class="caso__desc">Diseño e instalación de la red Shienenbus para Body Tracking.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">GM Argentina y VW Argentina</h3>
+          <p class="caso__desc">Colocación de BarCode y programación del sistema de posicionamiento absoluto.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">GM Argentina y VW Argentina</h3>
+          <p class="caso__desc">Sistema de supervisión y control.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">General Motors Argentina</h3>
+          <p class="caso__desc">Modificación de transportadores en línea de ensamble de vehículos.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">General Motors Argentina</h3>
+          <p class="caso__desc">Ingeniería Improvement Over Head Conveyor.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">General Motors Argentina</h3>
+          <p class="caso__desc">Revamping tecnológico de la línea de asientos.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">General Motors Argentina</h3>
+          <p class="caso__desc">Reubicación de la estación de abastecimiento de combustible.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">General Motors Argentina</h3>
+          <p class="caso__desc">Diseño e instalación del sistema Andon e infraestructura Ethernet (Viva Andon).</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Ford Argentina</h3>
+          <p class="caso__desc">Reforma del sistema de control OHC, línea Focus.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Ford Argentina</h3>
+          <p class="caso__desc">Actualización del sistema de control.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Ford Argentina</h3>
+          <p class="caso__desc">Automatización del almacén y buffer Pintura-Ensamble, línea Ranger.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Ford Argentina</h3>
+          <p class="caso__desc">Automatización del sistema de llenado de aceite, línea Ranger.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Ford Argentina</h3>
+          <p class="caso__desc">Seguridad en cama de selladores, Ranger.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">Peugeot</h3>
+          <p class="caso__desc">Desarrollo de ingeniería de detalle del suministro eléctrico en planta de pintura Polonia.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="auto">
+          <h3 class="caso__cliente">LCD</h3>
+          <p class="caso__desc">Automatización de las barreras de control de ingreso y egreso de camiones.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Automatización</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Oleaginosa Moreno – Puerto Galván, Bahía Blanca</h3>
+          <p class="caso__desc">Estudio de Arc Flash en las celdas de MT de alimentación a los transformadores y en los tableros TGBT.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Cervecería y Maltería Quilmes – Planta Sur</h3>
+          <p class="caso__desc">Estudio de riesgo eléctrico (Arc Flash).</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Sancor</h3>
+          <p class="caso__desc">Estudio de Arc Flash para conocer el grado de peligro al que están expuestos los trabajadores.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Klöckner Pentaplast – Córdoba</h3>
+          <p class="caso__desc">Estudio de riesgo de Arc Flash en la planta.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Nestlé Purina – Santo Tomé</h3>
+          <p class="caso__desc">Estudio de Arc Flash y requisitos mínimos de seguridad para maniobras en equipos de MT y BT.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">AES – Central Termoeléctrica San Nicolás</h3>
+          <p class="caso__desc">Estudio de riesgo de Arc Flash en el generador de arranque en negro.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Swift JBS Argentina</h3>
+          <p class="caso__desc">Asesoramiento y capacitación sobre riesgo eléctrico y procedimiento de operación de equipos eléctricos.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Paladini – Villa Gobernador Gálvez</h3>
+          <p class="caso__desc">Nueva subestación de planta: ingeniería eléctrica y civil para la construcción de una nueva subestación transformadora.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Estudio de cargabilidad</h3>
+          <p class="caso__desc">Estudio eléctrico de cargabilidad de un sistema de producción, con relevamiento de planta y actualización del plano unifilar general.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Nuevo Cerro Dragón – Yacimiento Estancia La Cholita, Santa Cruz</h3>
+          <p class="caso__desc">Electrificación del yacimiento.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Acindar</h3>
+          <p class="caso__desc">Reemplazo de TV 220 kV: proyecto técnico de revamping de los 6 transformadores de medición de tensión (SMEC).</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Hilado SA – Monte Caseros</h3>
+          <p class="caso__desc">Adecuación del sistema de medición comercial SMEC de la planta y cambio de transformador de tensión.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Fibra Papelera – Buenos Aires</h3>
+          <p class="caso__desc">Proyecto SMEC: ingeniería eléctrica para modificar la instalación del sistema de medición existente.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Papelera Samseng – Buenos Aires</h3>
+          <p class="caso__desc">Nueva instalación del sistema de medición comercial SMEC para la planta industrial.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">AES – Central Hidroeléctrica Alicurá</h3>
+          <p class="caso__desc">Adecuación SMEC: reemplazo del medidor con modernización del equipamiento y del esquema de comunicación.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Curtiembre Arlei – Las Toscas, Santa Fe</h3>
+          <p class="caso__desc">Provisión de mano de obra de ingeniería eléctrica y parametrización para el reemplazo del medidor SMEC.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Patagonia Bioenergía – San Lorenzo, Santa Fe</h3>
+          <p class="caso__desc">Adecuación SMEC: soporte de mano de obra e ingeniería eléctrica y parametrización del sistema de medición.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Rafaela Alimentos</h3>
+          <p class="caso__desc">Cambio de celdas de media tensión Schneider Electric.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+        <article class="caso" data-cat="elec">
+          <h3 class="caso__cliente">Gerdau</h3>
+          <p class="caso__desc">Revamping de la subestación principal 33/6,6 kV: reemplazo de interruptores de 33 kV por celdas SM6 de Schneider con protecciones SEPAM.</p>
+          <div class="caso__etiquetas"><span class="etiqueta">Estudios Eléctricos MT/BT</span></div>
+        </article>
+    </div>
+    <p class="casos__nota">Se muestra una selección de proyectos. ¿Busca una referencia específica? <a href="#contacto">Consúltenos</a>.</p>
+  </div>
+</section>
+
+<!-- 6. LECCIONES APRENDIDAS -->
+<section class="seccion seccion--alt" id="sabiduria">
+  <div class="contenedor sabiduria">
+    <div class="sabiduria__texto">
+    <div class="titulo-seccion">
+      <span class="sobretitulo">Gestión de la Sabiduría</span>
+      <h2>Lecciones aprendidas: su proyecto no pierde lo que aprendió</h2>
+    </div>
+    <p class="bajada" style="max-width:820px">En la ingeniería tradicional, el conocimiento se retira de la planta junto con los contratistas. En CDS transformamos cada proyecto en un activo intelectual permanente para el cliente: con nuestro Libro de Lecciones Aprendidas, apoyado en herramientas de inteligencia artificial, anticipamos riesgos y evitamos repetir errores.</p>
+    <div class="grilla grilla--3" style="margin-top:1.6rem">
+      <div class="tarjeta tarjeta--simple"><h3>Proyectos fuera de plazo</h3></div>
+      <div class="tarjeta tarjeta--simple"><h3>Sobrecostos inesperados</h3></div>
+      <div class="tarjeta tarjeta--simple"><h3>Paradas de planta mal coordinadas</h3></div>
+    </div>
+    <p style="margin-top:1rem">Si su proyecto tiene alguno de estos problemas, podemos asistirle.</p>
+    </div>
+    <figure class="sabiduria__tapa">
+      <img src="img/libro-lecciones-aprendidas.jpg" width="640" height="903" alt="Tapa de un Libro de Lecciones Aprendidas de CDS Ingeniería: proyecto de instalación de robots en una planta de carrocerías" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<!-- 7. CONTACTO -->
+<section class="seccion seccion--oscura" id="contacto">
+  <div class="contenedor contacto">
+    <div>
+      <span class="sobretitulo">Contacto</span>
+      <h2>Conversemos su próximo proyecto o parada de planta</h2>
+      <p class="bajada">Asistimos a todo Latinoamérica. Envíenos un mensaje y lo contactaremos a la brevedad.</p>
+      <ul class="datos">
+        <li><strong>Correo</strong><a href="mailto:amotta@cdsingenieria.com.ar">amotta@cdsingenieria.com.ar</a></li>
+        <li><strong>WhatsApp</strong><a href="https://wa.me/5493415421624" rel="noopener">+54 9 341 542 1624</a></li>
+        <li><strong>Dirección</strong>Av. Fuerza Aérea 3104, Funes, Santa Fe (2132), Argentina</li>
+        <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/company/cds-ingenier-a-srl" rel="noopener">CDS Ingeniería SRL</a></li>
+      </ul>
+      <a class="boton boton--borde" href="https://wa.me/5493415421624" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+
+    <form class="formulario" id="formContacto" novalidate>
+      <input type="hidden" name="access_key" value="626fea0c-8c48-4d0f-8d3b-aeb66397907c">
+      <input type="hidden" name="subject" value="Nuevo mensaje desde la web de CDS Ingeniería">
+      <input type="hidden" name="from_name" value="Web CDS Ingeniería">
+      <!-- Antispam (honeypot): debe quedar vacío -->
+      <div class="oculto" aria-hidden="true"><label>No completar <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="campo"><label for="nombre">Nombre y apellido *</label><input type="text" id="nombre" name="nombre" required autocomplete="name"></div>
+      <div class="campo"><label for="empresa">Empresa</label><input type="text" id="empresa" name="empresa" autocomplete="organization"></div>
+      <div class="campo"><label for="email">Correo electrónico *</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+      <div class="campo"><label for="telefono">Teléfono / WhatsApp</label><input type="tel" id="telefono" name="telefono" autocomplete="tel"></div>
+      <div class="campo"><label for="mensaje">Cuéntenos su proyecto *</label><textarea id="mensaje" name="mensaje" required></textarea></div>
+      <div class="campo campo--check">
+        <input type="checkbox" id="acepto" name="acepto" required>
+        <label for="acepto">Acepto que CDS Ingeniería use los datos ingresados para responder esta consulta. *</label>
+      </div>
+      <button class="boton" type="submit" id="enviar">Enviar mensaje</button>
+      <p class="estado" id="estado" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
 </main>
 
 <footer class="pie">
   <div class="contenedor pie__interior">
-    <img src="../img/logo-cds.png" width="580" height="196" alt="CDS Ingeniería" loading="lazy">
+    <img src="img/logo-cds.png" width="580" height="196" alt="CDS Ingeniería" loading="lazy">
     <div>
       <div>Gestión de Proyectos de Ingeniería y Construcción en Procesos Industriales</div>
       <div>2001 – 2026 · Motta &amp; Asoc. · Todos los derechos reservados</div>
@@ -61,7 +624,90 @@
   </div>
 </footer>
 
-<script type="application/json" id="rs-datos">{"salt":"Rde61S7/6oPEZTUWR2DjBg==","it":200000,"titulo":"Rafaela Alimentos – Planta Casilda | CDS Ingeniería","html":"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","archivos":{"layout":{"f":"a/d20e1efa86bba0cd.bin","m":"image/png"},"trafo_actual":{"f":"a/15714a0c8ff50291.bin","m":"image/jpeg"},"fenolicos":{"f":"a/b8b52b001fd4b2d9.bin","m":"image/jpeg"},"arrancadores":{"f":"a/dbd87c1ca10dc073.bin","m":"image/jpeg"},"wa_0901":{"f":"a/ec9ccf8307526e13.bin","m":"image/jpeg"},"wa_0916a":{"f":"a/a2ed25d6e5145090.bin","m":"image/jpeg"},"wa_0916b":{"f":"a/ce80cbc4537a3981.bin","m":"image/jpeg"},"arranc_futuro":{"f":"a/8bb9830697875f2e.bin","m":"image/jpeg"},"cap_0936a":{"f":"a/ba7d39c0812557f8.bin","m":"image/jpeg"},"gemini":{"f":"a/ff539a0fb28db199.bin","m":"image/jpeg"},"transfor":{"f":"a/bd2c47e1ec869d30.bin","m":"image/jpeg"},"ccm03b":{"f":"a/8ed09c9920dc2813.bin","m":"image/jpeg"},"cables_bt":{"f":"a/aa3f5524bb4c7f95.bin","m":"image/jpeg"},"tgbt03":{"f":"a/754bc809bfc97c73.bin","m":"image/jpeg"},"tgbt03_embalado":{"f":"a/ae834a2b80e87fe0.bin","m":"image/jpeg"},"pdf_memoria":{"f":"a/332523baf2f08f82.bin","m":"application/pdf"},"th_memoria":{"f":"a/474bfaa7c7343c4e.bin","m":"image/png"},"pdf_cronograma":{"f":"a/78a5bf1d4822a2b2.bin","m":"application/pdf"},"th_cronograma":{"f":"a/2532517ad20e86a5.bin","m":"image/png"},"equipos_nuevos":{"f":"a/fe9314c4c080750d.bin","m":"image/jpeg"},"unifilar":{"f":"a/98df57da9e8c8e4c.bin","m":"image/png"},"ccm01":{"f":"a/47d52fc464e3008b.bin","m":"image/jpeg"},"t_a":{"f":"a/d8b6ec37cbd8f111.bin","m":"image/png"},"t_b":{"f":"a/76020f245014e550.bin","m":"image/png"},"t_c":{"f":"a/863d548619e8849b.bin","m":"image/png"},"t_d":{"f":"a/71ba6c3848ec54d5.bin","m":"image/png"},"t_e":{"f":"a/2243123399f3d091.bin","m":"image/png"},"t_f":{"f":"a/5373c202094dabd8.bin","m":"image/png"},"t_l":{"f":"a/2c7c50ae88334cba.bin","m":"image/png"},"t_m":{"f":"a/3774a6b9949b3b1a.bin","m":"image/png"},"grupo":{"f":"a/82bff16e06d56225.bin","m":"image/jpeg"},"tablero_bt":{"f":"a/66d07a4fb9d14c1d.bin","m":"image/jpeg"},"tgbt03_real":{"f":"a/832fff98422c5d48.bin","m":"image/jpeg"},"adic_bombas":{"f":"a/b91b16923f55a739.bin","m":"image/jpeg"},"adic_condensador":{"f":"a/5787000ae239b7e5.bin","m":"image/jpeg"},"adic_columna":{"f":"a/d29f7b7e79267e1e.bin","m":"image/jpeg"},"adic_panel":{"f":"a/e1eb0dcc102c1b05.bin","m":"image/jpeg"},"adic_bandeja":{"f":"a/612aaf89da8bf835.bin","m":"image/jpeg"},"adic_agua":{"f":"a/03350e25a1be59a9.bin","m":"image/jpeg"},"adic_compresor":{"f":"a/816004132c87163f.bin","m":"image/jpeg"},"adic_cosphi":{"f":"a/90d861019aa92f00.bin","m":"image/jpeg"},"op4_cc02_tableros":{"f":"a/799332935de00ce1.bin","m":"image/jpeg"},"op4_cables":{"f":"a/6de85b4c15439424.bin","m":"image/jpeg"},"adic_monitoreo":{"f":"a/1fde7a0f6c6eab04.bin","m":"image/jpeg"},"pdf_monitoreo":{"f":"a/dd862f94f45fc199.bin","m":"application/pdf"}}}</script>
-<script src="rasa.js"></script>
+<script>
+(function () {
+  // Menú móvil
+  var boton = document.getElementById('menuBoton'), nav = document.getElementById('menuNav');
+  boton.addEventListener('click', function () {
+    var abierto = nav.classList.toggle('abierto');
+    boton.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { nav.classList.remove('abierto'); boton.setAttribute('aria-expanded', 'false'); }
+  });
+
+  // Filtro de casos
+  var filtros = document.querySelectorAll('.filtro'), casos = document.querySelectorAll('.caso');
+  filtros.forEach(function (f) {
+    f.addEventListener('click', function () {
+      var cat = f.getAttribute('data-filtro');
+      filtros.forEach(function (x) { x.setAttribute('aria-pressed', x === f ? 'true' : 'false'); });
+      casos.forEach(function (c) { c.hidden = !(cat === 'todos' || c.getAttribute('data-cat') === cat); });
+    });
+  });
+
+  // Carrusel: desplazamiento con botones, automático lento, pausable (y desactivado si el usuario reduce el movimiento)
+  var pista = document.getElementById('carPista'), btnA = document.getElementById('carAnterior'),
+      btnS = document.getElementById('carSiguiente'), btnP = document.getElementById('carPausa');
+  var reducido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var pausado = reducido, timer = null;
+  function paso() { return Math.max(pista.clientWidth * 0.7, 240); }
+  function mover(dir) {
+    var fin = pista.scrollWidth - pista.clientWidth - 4;
+    if (dir > 0 && pista.scrollLeft >= fin) pista.scrollTo({ left: 0, behavior: reducido ? 'auto' : 'smooth' });
+    else if (dir < 0 && pista.scrollLeft <= 4) pista.scrollTo({ left: fin, behavior: reducido ? 'auto' : 'smooth' });
+    else pista.scrollBy({ left: dir * paso(), behavior: reducido ? 'auto' : 'smooth' });
+  }
+  function iniciar() { detener(); if (!pausado) timer = setInterval(function () { mover(1); }, 4500); }
+  function detener() { if (timer) { clearInterval(timer); timer = null; } }
+  function actualizarPausa() {
+    btnP.setAttribute('aria-pressed', pausado ? 'true' : 'false');
+    btnP.innerHTML = pausado ? '&#9654;' : '&#10074;&#10074;';
+    btnP.setAttribute('aria-label', pausado ? 'Reanudar el movimiento automático' : 'Pausar el movimiento automático');
+  }
+  btnA.addEventListener('click', function () { mover(-1); });
+  btnS.addEventListener('click', function () { mover(1); });
+  btnP.addEventListener('click', function () { pausado = !pausado; actualizarPausa(); iniciar(); });
+  pista.addEventListener('mouseenter', detener);
+  pista.addEventListener('mouseleave', iniciar);
+  pista.addEventListener('focusin', detener);
+  pista.addEventListener('touchstart', detener, { passive: true });
+  pista.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); mover(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); mover(-1); }
+  });
+  actualizarPausa(); iniciar();
+
+  // Formulario (Web3Forms, sin servidor propio)
+  var form = document.getElementById('formContacto'), estado = document.getElementById('estado'), enviar = document.getElementById('enviar');
+  var WHATSAPP = 'https://wa.me/5493415421624';
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    estado.className = 'estado'; estado.textContent = '';
+    if (!form.nombre.value.trim() || !form.email.value.trim() || !form.mensaje.value.trim() || !form.acepto.checked) {
+      estado.className = 'estado estado--error';
+      estado.textContent = 'Complete los campos obligatorios (*) y acepte el uso de datos.';
+      return;
+    }
+    if (form.botcheck.checked) return;
+    enviar.disabled = true; estado.textContent = 'Enviando…';
+    var datos = {}; new FormData(form).forEach(function (v, k) { datos[k] = v; });
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(datos)
+    }).then(function (r) { return r.json(); }).then(function (j) {
+      if (j.success) {
+        estado.className = 'estado estado--ok';
+        estado.textContent = 'Gracias por contactarnos. Le responderemos a la brevedad.';
+        form.reset();
+      } else { throw new Error('rechazado'); }
+    }).catch(function () {
+      estado.className = 'estado estado--error';
+      estado.innerHTML = 'No pudimos enviar el mensaje. Escríbanos por <a href="' + WHATSAPP + '">WhatsApp</a> o a amotta@cdsingenieria.com.ar.';
+    }).finally(function () { enviar.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>
