@@ -172,3 +172,29 @@ ul.rs-adic li > figure { grid-column: 2; grid-row: 1 / span 20; margin: 0; }
   ul.rs-adic li { display: block; }
   ul.rs-adic li > figure { margin-top: .7rem; }
 }
+
+/* Cronograma tentativo (infograma) */
+.rs-crono { border-left-color: #0E7C86; }
+.rs-crono .rs-sub { margin: 0 0 .9rem; }
+.rs-crono__trafos { list-style: none; padding: 0; margin: 0 0 1.1rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.rs-crono__trafos li { background: #F1F8F9; border: 1px solid #CFE6E9; border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; font-size: .9rem; }
+.rs-crono__trafos b { color: #0E5F68; font-size: 1rem; }
+.rs-crono__trafos em { font-style: normal; font-weight: 700; color: #0E7C86; margin-top: 4px; }
+.rs-crono__lista { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: stretch; counter-reset: none; }
+.rs-crono__op { background: #fff; border: 1px solid var(--color-borde); border-top: 5px solid #0E7C86; border-radius: 8px; padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.rs-crono__cab { display: flex; align-items: center; gap: 10px; }
+.rs-crono__num { flex: none; width: 42px; height: 42px; border-radius: 50%; background: #0E7C86; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.rs-crono__cab strong { display: block; line-height: 1.2; }
+.rs-crono__cab span:not(.rs-crono__num) { display: block; color: #0E5F68; font-weight: 700; }
+.rs-crono__cond { margin: 0; background: #FFF3D6; border: 1px solid #F0D58A; color: #5A4300; border-radius: 6px; padding: 6px 9px; font-size: .88rem; font-weight: 600; }
+.rs-crono__pre { margin: 0; font-size: .9rem; background: #F4F6F8; border-radius: 6px; padding: 6px 9px; }
+.rs-crono__tareas { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 7px; }
+.rs-crono__tareas li { position: relative; padding-left: 24px; font-size: .93rem; margin: 0; }
+.rs-crono__tareas li::before { content: "✔"; position: absolute; left: 0; top: 0; color: #0E7C86; font-weight: 800; }
+.rs-crono__tareas li.cierre::before { content: "🏁"; }
+.rs-crono__tareas li.cierre { font-weight: 700; }
+.rs-crono__vuelta { margin: auto 0 0; font-size: .88rem; color: var(--color-texto-suave); border-top: 1px dashed #C9D3DB; padding-top: 8px; }
+.rs-crono__nota { margin: 1rem 0 0; font-size: .9rem; background: #FFF8E1; border-left: 4px solid #F0C04A; border-radius: 6px; padding: 8px 12px; }
+@media (max-width: 760px) {
+  .rs-crono__trafos, .rs-crono__lista { grid-template-columns: 1fr; }
+}
