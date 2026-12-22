@@ -203,3 +203,5 @@ ul.rs-adic li > figure { grid-column: 2; grid-row: 1 / span 20; margin: 0; }
 .rs-separador { margin: 3rem 0 1.4rem; padding-top: 1.5rem; border-top: 4px solid #E0A526; }
 .rs-separador h3 { margin: 0 0 .5rem; font-size: 1.4rem; line-height: 1.25; }
 .rs-separador p { margin: 0; max-width: 62ch; color: var(--color-texto-suave); font-size: 1.02rem; line-height: 1.55; }
+
+.rs-separador--ejec { border-top-color: #0E7C86; margin-top: 2.2rem; }
