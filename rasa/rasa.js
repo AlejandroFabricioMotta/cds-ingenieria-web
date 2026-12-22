@@ -72,7 +72,7 @@
   destino.addEventListener('scroll', function (e) {
     var p = e.target; if (!p.classList || !p.classList.contains('rs-carrusel__pista')) return;
     var pos = p.parentNode.querySelector('.rs-carrusel__pos'), i = Math.round(p.scrollLeft / (p.clientWidth + 20));
-    pos.textContent = (i + 1) + ' / ' + p.children.length;
+    pos.textContent = (p.children.length - i) + ' / ' + p.children.length;
   }, true);
   campo.focus();
 })();
