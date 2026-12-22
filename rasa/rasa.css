@@ -160,3 +160,15 @@ ul.rs-adic li { background: #fff; border: 1px solid var(--color-borde); border-r
 .rs-par.rs-par--vert { grid-template-columns: 1fr 1fr; max-width: 700px; }
 .rs-par--vert .rs-fig--vert { max-width: 100%; }
 .rs-par--vert .rs-fig--vert img { aspect-ratio: 3 / 4; object-fit: cover; }
+
+/* Tareas adicionales a la OC: una debajo de otra; texto a la izquierda, imagen a la derecha */
+ul.rs-adic { grid-template-columns: 1fr; }
+ul.rs-adic li { display: grid; grid-template-columns: 1fr minmax(200px, 38%); column-gap: 20px; align-items: start; }
+ul.rs-adic li:not(:has(figure)) { display: block; }
+ul.rs-adic li > * { grid-column: 1; }
+ul.rs-adic li > figure { grid-column: 2; grid-row: 1 / span 20; margin: 0; }
+.rs-adic .rs-fig img { aspect-ratio: auto; object-fit: contain; }
+@media (max-width: 760px) {
+  ul.rs-adic li { display: block; }
+  ul.rs-adic li > figure { margin-top: .7rem; }
+}
